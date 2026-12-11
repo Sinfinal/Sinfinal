@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" fill="none" role="img" aria-label="308 GitHub contributions in the last year">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" fill="none" role="img" aria-label="312 GitHub contributions in the last year">
   <rect width="840" height="176" rx="10" fill="#0E0D0C"/>
   <rect x="0.5" y="0.5" width="839" height="175" rx="9.5" stroke="#262320"/>
 
   <circle cx="48" cy="24" r="3" fill="#C83E2B"/>
-  <text x="60" y="28" fill="#F2EFE9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">EXPOSURE LOG · 308 CONTRIBUTIONS</text>
-  <text x="794" y="28" text-anchor="end" fill="#8C857B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.8">41 ACTIVE DAYS · PEAK 171</text>
+  <text x="60" y="28" fill="#F2EFE9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">EXPOSURE LOG · 312 CONTRIBUTIONS</text>
+  <text x="794" y="28" text-anchor="end" fill="#8C857B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.8">41 ACTIVE DAYS · PEAK 154</text>
 
   <rect x="46.0" y="44.0" width="11" height="11" rx="2" fill="#1A1816"><title>2025-12-14: 0</title></rect>
   <rect x="46.0" y="58.5" width="11" height="11" rx="2" fill="#1A1816"><title>2025-12-15: 0</title></rect>
@@ -362,14 +362,15 @@
   <rect x="771.0" y="87.5" width="11" height="11" rx="2" fill="#3A2E24"><title>2026-12-02: 5</title></rect>
   <rect x="771.0" y="102.0" width="11" height="11" rx="2" fill="#3A2E24"><title>2026-12-03: 3</title></rect>
   <rect x="771.0" y="116.5" width="11" height="11" rx="2" fill="#1A1816"><title>2026-12-04: 0</title></rect>
-  <rect x="771.0" y="131.0" width="11" height="11" rx="2" fill="#3A2E24"><title>2026-12-05: 5</title></rect>
-  <rect x="785.5" y="44.0" width="11" height="11" rx="2" fill="#C83E2B"><title>2026-12-06: 171</title></rect>
+  <rect x="771.0" y="131.0" width="11" height="11" rx="2" fill="#3A2E24"><title>2026-12-05: 22</title></rect>
+  <rect x="785.5" y="44.0" width="11" height="11" rx="2" fill="#C83E2B"><title>2026-12-06: 154</title></rect>
   <rect x="785.5" y="58.5" width="11" height="11" rx="2" fill="#3A2E24"><title>2026-12-07: 13</title></rect>
   <rect x="785.5" y="73.0" width="11" height="11" rx="2" fill="#3A2E24"><title>2026-12-08: 6</title></rect>
   <rect x="785.5" y="87.5" width="11" height="11" rx="2" fill="#3A2E24"><title>2026-12-09: 5</title></rect>
-  <rect x="785.5" y="102.0" width="11" height="11" rx="2" fill="#3A2E24"><title>2026-12-10: 3</title></rect>
+  <rect x="785.5" y="102.0" width="11" height="11" rx="2" fill="#3A2E24"><title>2026-12-10: 7</title></rect>
+  <rect x="785.5" y="116.5" width="11" height="11" rx="2" fill="#1A1816"><title>2026-12-11: 0</title></rect>
 
-  <text x="46" y="159" fill="#8C857B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.6">2025-12-14 — 2026-12-10</text>
+  <text x="46" y="159" fill="#8C857B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.6">2025-12-14 — 2026-12-11</text>
   <text x="698" y="159" text-anchor="end" fill="#8C857B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">LESS</text>
   <rect x="708" y="150" width="10" height="10" rx="2" fill="#1A1816"/>
   <rect x="722" y="150" width="10" height="10" rx="2" fill="#3A2E24"/>
