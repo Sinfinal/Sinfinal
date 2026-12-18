@@ -1,4 +1,4 @@
 ﻿### Sinfinal
 
-Rust · JavaScript · Python
+
 
